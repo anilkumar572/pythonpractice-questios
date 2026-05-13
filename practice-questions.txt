@@ -1,0 +1,593 @@
+Python Practice Programs List (Beginner → Advanced)
+
+This list is designed to cover almost all important Python concepts:
+
+Variables
+Loops
+Functions
+OOP
+File Handling
+Exception Handling
+Collections
+Modules
+APIs
+Database
+GUI
+Automation
+Data Structures
+Algorithms
+Mini Projects
+Beginner Programs
+1. Hello World Program
+
+Concepts:
+
+Print statements
+Basic syntax
+2. Simple Calculator
+
+Operations:
+
+Addition
+Subtraction
+Multiplication
+Division
+
+Concepts:
+
+Input/output
+Operators
+Conditions
+3. Even or Odd Checker
+
+Concepts:
+
+if-else
+Modulus operator
+4. Largest of Three Numbers
+
+Concepts:
+
+Nested conditions
+5. Leap Year Checker
+
+Concepts:
+
+Logical operators
+6. Multiplication Table Generator
+
+Concepts:
+
+for loop
+7. Factorial Program
+
+Concepts:
+
+Loops
+Functions
+Recursion
+8. Fibonacci Series
+
+Concepts:
+
+Iteration
+Recursion
+9. Prime Number Checker
+
+Concepts:
+
+Loops
+Mathematical logic
+10. Palindrome Checker
+
+Concepts:
+
+Strings
+Slicing
+String Programs
+11. Count Vowels in a String
+
+Concepts:
+
+String traversal
+12. Reverse a String
+
+Concepts:
+
+Slicing
+Loops
+13. Word Counter
+
+Concepts:
+
+split()
+Lists
+14. Password Strength Checker
+
+Concepts:
+
+Conditions
+Regular expressions
+15. Anagram Checker
+
+Concepts:
+
+Sorting
+Strings
+List / Tuple / Dictionary Programs
+16. Student Marks Manager
+
+Features:
+
+Add marks
+Calculate average
+Find topper
+
+Concepts:
+
+Dictionary
+Lists
+17. Shopping Cart Program
+
+Features:
+
+Add/remove items
+Total bill
+
+Concepts:
+
+Lists
+Loops
+18. To-Do List App
+
+Features:
+
+Add task
+Delete task
+View tasks
+
+Concepts:
+
+CRUD operations
+19. Contact Book
+
+Features:
+
+Save contacts
+Search contacts
+
+Concepts:
+
+Dictionary
+Functions
+20. Expense Tracker
+
+Features:
+
+Add expenses
+Monthly report
+
+Concepts:
+
+Lists
+File handling
+File Handling Programs
+21. Notes App
+
+Features:
+
+Save notes to file
+Read notes
+
+Concepts:
+
+File handling
+22. Student Record System
+
+Features:
+
+Store student data in text file
+
+Concepts:
+
+File read/write
+23. CSV File Reader
+
+Features:
+
+Read employee/student CSV data
+
+Concepts:
+
+csv module
+24. Log File Analyzer
+
+Features:
+
+Count errors/warnings
+
+Concepts:
+
+File parsing
+Object-Oriented Programming (OOP)
+25. Bank Management System
+
+Features:
+
+Deposit
+Withdraw
+Balance check
+
+Concepts:
+
+Classes
+Objects
+Encapsulation
+26. Library Management System
+
+Features:
+
+Add books
+Borrow books
+Return books
+
+Concepts:
+
+OOP
+File/database handling
+27. Student Management System
+
+Features:
+
+Add students
+Update marks
+Search students
+
+Concepts:
+
+Classes
+CRUD operations
+28. Employee Payroll System
+
+Features:
+
+Salary calculation
+Bonus system
+
+Concepts:
+
+Inheritance
+Polymorphism
+29. Hospital Management System
+
+Features:
+
+Patient records
+Doctor assignment
+
+Concepts:
+
+Multiple classes
+Relationships
+Intermediate Projects
+30. Quiz Application
+
+Features:
+
+Multiple-choice questions
+Score tracking
+
+Concepts:
+
+Lists
+Dictionaries
+Functions
+31. ATM Simulation
+
+Features:
+
+PIN verification
+Withdraw/deposit
+
+Concepts:
+
+OOP
+Conditions
+32. Number Guessing Game
+
+Concepts:
+
+Random module
+Loops
+33. Rock Paper Scissors Game
+
+Concepts:
+
+Random module
+Game logic
+34. Snake and Ladder Game
+
+Concepts:
+
+Random
+Game loops
+35. Tic Tac Toe Game
+
+Concepts:
+
+2D lists
+Game logic
+Database Projects
+36. SQLite Student Database
+
+Features:
+
+Insert/update/delete students
+
+Concepts:
+
+sqlite3
+SQL queries
+37. Inventory Management System
+
+Features:
+
+Product stock management
+
+Concepts:
+
+Database
+CRUD
+38. Hotel Reservation System
+
+Features:
+
+Room booking
+Billing
+
+Concepts:
+
+Database integration
+GUI Projects
+39. Calculator GUI
+
+Libraries:
+
+Tkinter
+
+Concepts:
+
+GUI development
+40. Login Form GUI
+
+Features:
+
+Username/password validation
+
+Concepts:
+
+Tkinter
+Event handling
+41. Student Registration Form
+
+Features:
+
+Save data to database
+
+Concepts:
+
+GUI + Database
+API & Internet Projects
+42. Weather App
+
+Features:
+
+Fetch weather using API
+
+Concepts:
+
+requests module
+JSON parsing
+43. Currency Converter
+
+Features:
+
+Real-time exchange rates
+
+Concepts:
+
+APIs
+44. News App
+
+Features:
+
+Latest headlines
+
+Concepts:
+
+REST APIs
+Automation Projects
+45. Email Sender
+
+Features:
+
+Send emails automatically
+
+Concepts:
+
+smtplib
+46. PDF Merger
+
+Features:
+
+Merge multiple PDFs
+
+Concepts:
+
+PyPDF2
+47. File Organizer
+
+Features:
+
+Organize files by extension
+
+Concepts:
+
+os module
+shutil
+48. WhatsApp Message Automation
+
+Features:
+
+Send scheduled messages
+
+Concepts:
+
+pywhatkit
+Advanced Projects
+49. Chat Application
+
+Features:
+
+Client/server communication
+
+Concepts:
+
+Socket programming
+50. Web Scraper
+
+Features:
+
+Extract data from websites
+
+Concepts:
+
+BeautifulSoup
+requests
+51. Face Detection App
+
+Libraries:
+
+OpenCV
+
+Concepts:
+
+Computer vision
+52. Voice Assistant
+
+Features:
+
+Voice commands
+
+Concepts:
+
+Speech recognition
+AI basics
+53. AI Chatbot
+
+Features:
+
+Conversational bot
+
+Concepts:
+
+NLP
+APIs
+54. Online Exam System
+
+Features:
+
+Timer
+Scoreboard
+
+Concepts:
+
+OOP
+Database
+55. E-Commerce Backend
+
+Features:
+
+Products
+Cart
+Orders
+
+Concepts:
+
+Flask/Django
+APIs
+56. URL Shortener
+
+Concepts:
+
+Hashing
+Database
+57. Password Manager
+
+Features:
+
+Encryption
+Secure storage
+
+Concepts:
+
+Cryptography
+58. Blockchain Simulation
+
+Concepts:
+
+Hashing
+Linked blocks
+59. Multiplayer Game Server
+
+Concepts:
+
+Networking
+Threads
+60. AI Resume Screening System
+
+Features:
+
+Resume parsing
+Ranking
+
+Concepts:
+
+NLP
+Machine Learning
+Bonus Data Structures & Algorithms Programs
+61. Stack Implementation
+62. Queue Implementation
+63. Linked List
+64. Binary Search
+65. Bubble Sort
+66. Merge Sort
+67. Quick Sort
+68. Binary Tree Traversal
+69. Graph Traversal (DFS/BFS)
+70. Dijkstra Algorithm
+Best Order to Practice
+Phase 1
+
+1 → 15
+(Basics + Strings)
+
+Phase 2
+
+16 → 24
+(Collections + File Handling)
+
+Phase 3
+
+25 → 35
+(OOP + Mini Projects)
+
+Phase 4
+
+36 → 48
+(Database + GUI + APIs)
+
+Phase 5
+
+49 → 70
+(Advanced + DSA + AI)
